@@ -1,0 +1,56 @@
+<!--
+    Sandoval Benites Rodrigo Alessandro
+    20235225
+-->
+<html>
+    <head>
+        <title>PRACTICA 1</title>            
+        <link rel="stylesheet" href="./css/20235225.css"/>
+    </head>
+
+    <body>
+        <h1>PRACTICA CALIFICADA 1</h1>
+        <h5>Alumno: Sandoval Benites Rodrigo Alessandro</h5>
+        <h5>Codigo: 20235225</h5>
+
+        <div id="contenido">
+            <h2>Tabla</h2>
+            <div id="rpta"></div>
+
+        </div>
+
+        <div id="formulario">
+            <h2>Parametros</h2>
+            <form>
+                <label>Tamaño de Tabla</label>
+                <input type="number" id="numero">
+                <br>
+                <label>Forma de Generar Colores
+                    <br>
+                    <input type="radio" name="rcolor" value="M">Manual<input/>
+                    <input type="radio" name="rcolor" value="A">Aleatorio<input/>
+                </label>
+                <br>
+                <label>Color de Borde
+                    <br>
+                    <input type="color" id="bcolor"/>
+                </label>
+                <br>
+                <label>Color de Contenido
+                    <br>
+                    <input type="color" id="ccolor"/>
+                </label>
+                <br>
+                <input type="button" class="boton" value="Generar" onclick="generartabla()"/>
+
+
+
+                
+            </form>
+        </div>
+
+        <script src="./js/20235225.js"></script>
+    </body>
+
+
+</html>
